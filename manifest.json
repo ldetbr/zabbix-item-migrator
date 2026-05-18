@@ -1,0 +1,45 @@
+{
+    "manifest_version": 2.0,
+    "id": "item-data-migrator",
+    "name": "Item Data Migrator",
+    "author": "Leandro Dethloff",
+    "version": "1.0.0",
+    "namespace": "ItemDataMigrator",
+    "description": "Migrate historical data between Zabbix items with full audit trail and rollback capability",
+    "actions": {
+        "itemmigrator.list": {
+            "class": "CControllerItemMigratorList",
+            "view": "itemmigrator.list"
+        },
+        "itemmigrator.getitems": {
+            "class": "CControllerItemMigratorGetItems",
+            "layout": "layout.json"
+        },
+        "itemmigrator.preview": {
+            "class": "CControllerItemMigratorPreview",
+            "layout": null
+        },
+        "itemmigrator.execute": {
+            "class": "CControllerItemMigratorExecute",
+            "layout": null
+        },
+        "itemmigrator.rollback": {
+            "class": "CControllerItemMigratorRollback",
+            "layout": null
+        },
+        "itemmigrator.logs": {
+            "class": "CControllerItemMigratorLogs",
+            "view": "itemmigrator.logs",
+            "layout": "layout.htmlpage"
+        }
+    },
+    "assets": {
+        "css": [
+            "itemmigrator.css",
+            "itemmigrator-dark.css"
+        ],
+        "js": [
+            "itemmigrator.utils.js"
+        ]
+    }
+}

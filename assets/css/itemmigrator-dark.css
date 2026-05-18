@@ -1,0 +1,93 @@
+/**
+ * Item Data Migrator - Dark Theme Overrides
+ */
+
+[theme="dark-theme"] .migrator-info-box-mnz {
+    background: linear-gradient(135deg, #1a237e20 0%, #1b5e2020 100%);
+    border-left-color: #42a5f5;
+}
+[theme="dark-theme"] .migrator-info-box-mnz h4 { color: #64b5f6; }
+[theme="dark-theme"] .migrator-info-box-mnz ol,
+[theme="dark-theme"] .migrator-info-box-mnz ul { color: #b0bec5; }
+
+/* Wizard Steps */
+[theme="dark-theme"] .step-number-mnz { background: #424242; color: #757575; border-color: #424242; }
+[theme="dark-theme"] .step-label-mnz { color: #757575; }
+[theme="dark-theme"] .wizard-step-indicator-mnz.active .step-number-mnz { background: #42a5f5; border-color: #42a5f5; box-shadow: 0 0 0 4px rgba(66, 165, 245, 0.2); }
+[theme="dark-theme"] .wizard-step-indicator-mnz.active .step-label-mnz { color: #42a5f5; }
+[theme="dark-theme"] .wizard-step-indicator-mnz.completed .step-number-mnz { background: #66bb6a; border-color: #66bb6a; }
+[theme="dark-theme"] .wizard-step-indicator-mnz.completed .step-label-mnz { color: #66bb6a; }
+[theme="dark-theme"] .step-connector-mnz { background: #424242; }
+[theme="dark-theme"] .wizard-step-indicator-mnz.completed + .step-connector-mnz { background: #66bb6a; }
+
+/* Wizard Step Content */
+[theme="dark-theme"] .wizard-step-mnz { background: #2b2c2e; border-color: #454545; }
+[theme="dark-theme"] .wizard-step-mnz h3 { color: #e0e0e0; border-bottom-color: #42a5f5; }
+[theme="dark-theme"] .wizard-actions-mnz { border-top-color: #454545; }
+
+/* Items Container */
+[theme="dark-theme"] .items-container-mnz { border-color: #454545; }
+[theme="dark-theme"] .items-placeholder-mnz { color: #757575; }
+[theme="dark-theme"] .items-loading-mnz { color: #42a5f5; }
+[theme="dark-theme"] .items-error-mnz { background: #4a1c1c; color: #ef9a9a; }
+[theme="dark-theme"] .items-search-mnz { background: #1f1f1f; border-bottom-color: #454545; }
+[theme="dark-theme"] .item-search-input-mnz { background: #2b2c2e; border-color: #454545; color: #e0e0e0; }
+[theme="dark-theme"] .items-count-mnz { color: #9e9e9e; }
+
+/* Items Table */
+[theme="dark-theme"] .items-table-mnz th { background: #1f1f1f; color: #b0bec5; border-bottom-color: #454545; }
+[theme="dark-theme"] .items-table-mnz td { border-bottom-color: #3a3a3a; color: #e0e0e0; }
+[theme="dark-theme"] .item-row-mnz:hover { background: #1a3a5c; }
+[theme="dark-theme"] .item-row-mnz.item-selected-mnz { background: #1e3a5f; }
+[theme="dark-theme"] .item-key-col-mnz code { background: #3d3d3d; color: #90caf9; }
+
+/* Selected Card */
+[theme="dark-theme"] .selected-card-content-mnz { background: #1b5e2020; border-color: #66bb6a; }
+[theme="dark-theme"] .selected-card-info-mnz { color: #e0e0e0; }
+[theme="dark-theme"] .selected-card-info-mnz small { color: #9e9e9e; }
+
+/* Preview */
+[theme="dark-theme"] .preview-error-mnz { background: #4a1c1c; color: #ef9a9a; border-left-color: #ef5350; }
+[theme="dark-theme"] .preview-card-mnz { border-color: #454545; }
+[theme="dark-theme"] .preview-source-mnz .preview-card-header-mnz { background: #1a237e40; color: #90caf9; border-bottom-color: #42a5f5; }
+[theme="dark-theme"] .preview-dest-mnz .preview-card-header-mnz { background: #1b5e2040; color: #a5d6a7; border-bottom-color: #66bb6a; }
+[theme="dark-theme"] .preview-card-body-mnz { background: #2b2c2e; }
+[theme="dark-theme"] .preview-field-mnz label { color: #9e9e9e; }
+[theme="dark-theme"] .preview-field-mnz code { background: #3d3d3d; color: #90caf9; }
+[theme="dark-theme"] .preview-field-mnz span { color: #e0e0e0; }
+[theme="dark-theme"] .preview-count-mnz { color: #42a5f5; }
+[theme="dark-theme"] .preview-arrow-mnz { color: #616161; }
+[theme="dark-theme"] .preview-summary-mnz { background: #1f1f1f; border-color: #454545; }
+[theme="dark-theme"] .preview-summary-mnz h4 { color: #e0e0e0; }
+[theme="dark-theme"] .summary-item-mnz { background: #2b2c2e; }
+[theme="dark-theme"] .summary-label-mnz { color: #9e9e9e; }
+[theme="dark-theme"] .summary-value-mnz { color: #e0e0e0; }
+[theme="dark-theme"] .summary-highlight-mnz { color: #42a5f5; }
+[theme="dark-theme"] .preview-warning-mnz { background: #ffc10720; color: #ffca28; }
+
+/* Result */
+[theme="dark-theme"] .result-details-mnz { background: #1f1f1f; }
+[theme="dark-theme"] .result-logid-mnz code { background: #3d3d3d; }
+
+/* Modal */
+[theme="dark-theme"] .modal-content-mnz { background: #2b2c2e; }
+[theme="dark-theme"] .modal-header-mnz { background: #1f1f1f; border-bottom-color: #454545; }
+[theme="dark-theme"] .modal-header-mnz h3 { color: #f0f0f0; }
+[theme="dark-theme"] .modal-footer-mnz { background: #1f1f1f; border-top-color: #454545; }
+[theme="dark-theme"] .confirm-details-mnz { background: #ffc10720; color: #ffca28; }
+
+/* Logs */
+[theme="dark-theme"] .log-stat-card-mnz { background: #2b2c2e; border-color: #454545; }
+[theme="dark-theme"] .log-stat-label-mnz { color: #9e9e9e; }
+[theme="dark-theme"] .log-host-name-mnz { color: #e0e0e0; }
+[theme="dark-theme"] .log-item-name-mnz { color: #9e9e9e; }
+[theme="dark-theme"] .status-success-mnz { background: #1b5e2040; color: #66bb6a; }
+[theme="dark-theme"] .status-error-mnz { background: #b71c1c30; color: #ef9a9a; }
+[theme="dark-theme"] .status-rollback-mnz { background: #f57f1730; color: #ffb74d; }
+[theme="dark-theme"] .status-rolledback-mnz { background: #42424240; color: #9e9e9e; }
+[theme="dark-theme"] .detail-section-mnz { background: #1f1f1f; border-color: #454545; }
+[theme="dark-theme"] .detail-section-mnz h4 { color: #42a5f5; border-bottom-color: #454545; }
+[theme="dark-theme"] .detail-row-mnz label { color: #9e9e9e; }
+[theme="dark-theme"] .detail-row-mnz code { background: #3d3d3d; color: #90caf9; }
+[theme="dark-theme"] .detail-row-mnz { color: #e0e0e0; }
+[theme="dark-theme"] .detail-error-mnz { background: #4a1c1c; border-color: #ef5350; }

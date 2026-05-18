@@ -1,0 +1,5 @@
+{
+    "allowed_user_group": "migrationadmins",
+    "log_file": "logs/migrations.json",
+    "require_confirmation": true
+}

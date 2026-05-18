@@ -1,0 +1,13 @@
+{
+    "name": "leandro/item-data-migrator",
+    "description": "Zabbix Item Data Migration Module - Migrate historical data between items",
+    "type": "library",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\ItemDataMigrator\\": ""
+        }
+    }
+}
